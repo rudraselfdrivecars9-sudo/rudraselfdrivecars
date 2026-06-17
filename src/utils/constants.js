@@ -8,7 +8,7 @@ export const BUSINESS = {
   attachmentPhone: '9666952523',
   attachmentPhoneIntl: '+919666952523',
   attachmentWhatsapp: '919666952523',
-  emails: ['saikiranpeddapuram@gmail.com', 'Rudraselfdrivecars9@gmail.com'],
+  emails: [ 'Rudraselfdrivecars9@gmail.com'],
   startingPrice: 999,
   address: {
     line1: 'Police Station Back Side',
