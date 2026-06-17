@@ -39,9 +39,9 @@ export default function Navbar() {
         </ul>
 
         <div className="hidden items-center gap-3 lg:flex">
-          <a href={CALL_LINK} className="btn-gold text-sm">
+          <a href={CALL_LINK} className="btn-gold text-sm whitespace-nowrap">
             <Phone className="h-4 w-4" />
-            {BUSINESS.phone}
+            <span>Booking Helpline: {BUSINESS.phone}</span>
           </a>
         </div>
 
@@ -78,7 +78,7 @@ export default function Navbar() {
               <li className="mt-2">
                 <a href={CALL_LINK} className="btn-gold w-full">
                   <Phone className="h-4 w-4" />
-                  Call {BUSINESS.phone}
+                  <span>Booking Helpline: {BUSINESS.phone}</span>
                 </a>
               </li>
             </ul>

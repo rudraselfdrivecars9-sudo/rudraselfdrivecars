@@ -1,11 +1,13 @@
-// Central business information for Rudra Self Drive Cars
 export const BUSINESS = {
   name: "RUDRA SELF DRIVE CAR'S",
   shortName: 'Rudra Self Drive',
   tagline: 'Drive More, Pay Less, Live More!',
-  phone: '9666651858',
-  phoneIntl: '+919666651858',
-  whatsapp: '919666651858',
+  phone: '9666952520',
+  phoneIntl: '+919666952520',
+  whatsapp: '919666952520',
+  attachmentPhone: '9666952523',
+  attachmentPhoneIntl: '+919666952523',
+  attachmentWhatsapp: '919666952523',
   emails: ['saikiranpeddapuram@gmail.com', 'Rudraselfdrivecars9@gmail.com'],
   startingPrice: 999,
   address: {
@@ -27,6 +29,12 @@ export const WHATSAPP_LINK = `https://wa.me/${BUSINESS.whatsapp}?text=${encodeUR
 )}`
 
 export const CALL_LINK = `tel:${BUSINESS.phoneIntl}`
+
+export const ATTACHMENT_CALL_LINK = `tel:${BUSINESS.attachmentPhoneIntl}`
+
+export const ATTACHMENT_WHATSAPP_LINK = `https://wa.me/${BUSINESS.attachmentWhatsapp}?text=${encodeURIComponent(
+  "Hi! I want to attach my car to the Rudra Self Drive Cars fleet. Please share the details and requirements."
+)}`
 
 export const NAV_LINKS = [
   { label: 'Home', href: '#home' },
